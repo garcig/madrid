@@ -3,7 +3,24 @@
 <style>
 :root{--navy:#081a34;--navy2:#102a4b;--gold:#e2bf75;--cream:#fff6e5;--ink:#17243a;--muted:#6d7a8d;--line:#e6e9ef;--green:#177b59}*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.hero{background:radial-gradient(ellipse at 70% 0%,#22436a 0,#102a4b 38%,#07172f 100%);color:#fff;padding:26px 18px 24px;position:relative;overflow:hidden}.hero:after{content:'✦  ✧  ❄  ✦  ✧';position:absolute;right:10px;top:15px;color:#dfc078;opacity:.5;letter-spacing:9px}.wrap{max-width:780px;margin:auto}.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:11px;color:var(--gold);font-weight:700}.hero h1{font-family:Georgia,serif;font-size:clamp(28px,7vw,46px);line-height:1.05;margin:8px 0;color:#fff}.hero h1 span{color:var(--gold)}.hero p{margin:8px 0 0;color:#e8eef8}.heart{color:#e9c16e}.tagline{font-family:Georgia,serif;font-style:italic;color:#f4e3bf!important;font-size:18px}.container{padding:14px;max-width:780px;margin:auto}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 3px 15px #172a4508}.intro{background:#fffaf0;border-color:#efdfbb}.intro h2{margin:0 0 6px;font-family:Georgia,serif;color:#7a581d}.daytabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.daybtn{border:1px solid #d6deeb;border-radius:12px;background:#fff;padding:10px 6px;font-weight:700;color:var(--navy);cursor:pointer}.daybtn.active{background:var(--navy);color:#fff;border-color:var(--navy)}.daybtn small{display:block;font-weight:500;opacity:.8}.day h2{font-size:21px;margin:2px 0 10px;color:var(--navy)}.day h3{margin:16px 0 6px;font-size:15px;color:#8a641f}.timeline{display:grid;gap:8px}.item{display:grid;grid-template-columns:82px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid #f0f2f5}.item:last-child{border-bottom:0}.time{font-weight:750;color:#98702d;font-size:14px}.item strong{display:block;color:#182a44}.item p{margin:2px 0;color:#59677a;font-size:14px}.pill{display:inline-block;border-radius:99px;background:#f0f4f9;color:#334b69;padding:3px 8px;font-size:12px;margin:3px 4px 3px 0}.linkbtn{display:inline-flex;align-items:center;margin:5px 5px 3px 0;padding:9px 12px;border-radius:10px;text-decoration:none;background:var(--navy);color:white;font-size:14px;font-weight:650}.linkbtn.alt{background:#eaf0f8;color:#173351}.linkbtn.gold{background:#9a702c;color:#fff}.note{font-size:13px;color:var(--muted)}.altbox{border-left:3px solid var(--gold);padding:10px 12px;background:#fffaf1;border-radius:0 12px 12px 0;margin-top:8px}.checklist label{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #eff1f4;align-items:flex-start}.checklist input{margin-top:5px;accent-color:var(--green)}.checklist label.done span{text-decoration:line-through;color:#8993a2}.hotel{background:#edf4fc;border-color:#d6e5f7}.hotel h2{margin-top:0;color:var(--navy)}.footer{text-align:center;color:#718096;padding:22px;font-size:13px}.hidden{display:none}.daycontent{display:none}.daycontent.active{display:block}.budgetremoved{display:none}
 @media(min-width:650px){.hero{padding:38px 26px}.container{padding:20px}.item{grid-template-columns:100px 1fr}}
+
+.gift-cover{min-height:100svh;display:grid;place-items:center;padding:24px 18px;background:radial-gradient(ellipse at 50% 15%,#25486d 0,#102a4b 38%,#06152c 100%);color:#fff;text-align:center;position:relative;overflow:hidden}
+.gift-cover:before,.gift-cover:after{content:'✦  ❄  ✧';position:absolute;color:#dfc078;opacity:.38;letter-spacing:14px;font-size:20px}.gift-cover:before{top:22px;left:8px}.gift-cover:after{bottom:22px;right:8px}.gift-inner{width:min(100%,520px);position:relative;z-index:1}.gift-kicker{font-size:11px;letter-spacing:.24em;color:#e4c57f;font-weight:800}.gift-cover h1{font-family:Georgia,serif;font-size:clamp(34px,9vw,54px);line-height:1.04;margin:16px 0;color:#fff}.gift-cover h1 span{color:#e2bf75}.gift-message{font-size:18px;line-height:1.6;color:#f7ecd5;margin:20px 0 8px}.gift-message strong{color:#f1d38f;font-family:Georgia,serif}.gift-signature{color:#e9c16e;font-size:14px;margin:12px 0 20px}.envelope-button{border:0;background:transparent;color:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;margin:8px auto;padding:10px;transition:transform .2s}.envelope-button:hover{transform:translateY(-3px)}.envelope{width:218px;height:142px;position:relative;display:block;background:#d7b76f;border-radius:12px;box-shadow:0 18px 36px #0005;border:1px solid #f4dfaa;overflow:hidden}.envelope:before{content:'';position:absolute;inset:0;background:linear-gradient(140deg,#c59b50,#e7cb87);clip-path:polygon(0 0,50% 57%,100% 0,100% 100%,0 100%);z-index:2}.envelope-flap{position:absolute;inset:0;background:#f0d99e;clip-path:polygon(0 0,100% 0,50% 66%);z-index:3;filter:drop-shadow(0 2px 2px #76531e33)}.envelope-heart{position:absolute;z-index:4;top:54px;left:50%;transform:translateX(-50%);color:#8a2532;font-size:28px}.envelope-letter{position:absolute;z-index:1;left:0;right:0;top:13px;font:700 15px Georgia,serif;letter-spacing:.12em;color:#15304d}.envelope-letter small{font-size:10px;letter-spacing:.2em}.open-label{margin-top:14px;border:1px solid #e3c37b;background:#e3c37b;color:#10243e;padding:12px 25px;border-radius:999px;font-weight:800;letter-spacing:.02em;box-shadow:0 5px 16px #0003}.gift-hint{color:#cbd7e8;font-size:13px;margin-top:12px}.gift-cover.opened .envelope{animation:openEnvelope .5s ease forwards}@keyframes openEnvelope{50%{transform:scale(1.07) rotate(-2deg)}100%{transform:scale(.92) translateY(-18px);opacity:.2}}.trip-app.hidden,.gift-cover.hidden{display:none!important}.daycontent[hidden]{display:none!important}
 </style></head><body>
+<section class="gift-cover" id="giftCover" aria-label="Sorpresa de cumpleaños">
+  <div class="gift-inner">
+    <div class="gift-kicker">UNA SORPRESA MUY ESPECIAL</div>
+    <h1>¡Felicidades por tus <span>48</span>! 🎂</h1>
+    <p class="gift-message">Este regalo es de tus hijos y de tu esposo,<br><strong>para vivirlo juntos, en familia.</strong></p>
+    <p class="gift-signature">Con todo nuestro amor · García Fernández ♥</p>
+    <button class="envelope-button" id="openGift" type="button" aria-label="Abrir mi regalo">
+      <span class="envelope" aria-hidden="true"><span class="envelope-flap"></span><span class="envelope-heart">♥</span><span class="envelope-letter">MADRID<br><small>4–7 DIC</small></span></span>
+      <span class="open-label">Abrir mi regalo</span>
+    </button>
+    <p class="gift-hint">Toca el sobre para descubrir nuestra aventura ✨</p>
+  </div>
+</section>
+<div id="tripApp" class="trip-app hidden">
 <header class="hero"><div class="wrap"><div class="eyebrow">4–7 diciembre 2026 · escapada sorpresa</div><h1>¡Felicidades por tus <span>48</span>! 🎂</h1><p class="tagline">Madrid, luces y momentos para recordar</p><p>Un viaje de los García Fernández, juntos en familia <span class="heart">♥</span></p></div></header>
 <main class="container">
 <section class="card intro"><h2>Una sorpresa para ti ✨</h2><p>Cuatro días para pasear, descubrir Madrid, vivir la Navidad y celebrar tu cumpleaños como más nos gusta: <b>los García Fernández, juntos</b>. Sin prisas, con muchas fotos, risas y algún capricho.</p><span class="pill">🎄 Navidad</span><span class="pill">👨‍👩‍👧‍👦 En familia</span><span class="pill">🎂 48 años</span></section>
@@ -17,7 +34,33 @@
 <section class="card"><h2>🎒 Checklist de viaje</h2><p class="note">Marca lo que ya está listo. Se conserva en este navegador.</p><div class="checklist" id="checklist"><label><input type="checkbox" data-key="tickets"><span>Entradas Palacio Real, Bernabéu y Prado revisadas/compradas</span></label><label><input type="checkbox" data-key="hotel"><span>Confirmación del hotel y parking comprobados</span></label><label><input type="checkbox" data-key="clothes"><span>Ropa de abrigo, guantes y calzado cómodo</span></label><label><input type="checkbox" data-key="chargers"><span>Móviles, cargadores y powerbank</span></label><label><input type="checkbox" data-key="documents"><span>DNI y documentación de los niños</span></label><label><input type="checkbox" data-key="snacks"><span>Agua y snacks para el viaje</span></label><label><input type="checkbox" data-key="weather"><span>Previsión meteorológica y tráfico revisados antes de salir</span></label></div></section>
 <section class="card"><h2>📌 Accesos rápidos</h2><a class="linkbtn alt" href="https://www.google.com/maps/dir/?api=1&destination=C.+Miguel+Yuste+14%2C+28037+Madrid&travelmode=transit" target="_blank">Metro / transporte al hotel</a><a class="linkbtn alt" href="https://www.google.com/maps/search/?api=1&query=parking+Miguel+Yuste+Madrid" target="_blank">Parkings hotel</a><a class="linkbtn alt" href="https://www.google.com/maps/search/?api=1&query=parking+Madrid+centro" target="_blank">Parkings centro</a><a class="linkbtn alt" href="https://www.google.com/maps/search/?api=1&query=restaurantes+Madrid+centro" target="_blank">Comer en Madrid</a></section>
 <div class="footer">Un regalo, cuatro días y un montón de recuerdos.<br><b>Los García Fernández · Navidad 2026</b> <span class="heart">♥</span></div></main>
+</div><!-- end tripApp -->
 <script>
-const tabs=[...document.querySelectorAll('.daybtn')], panels=[...document.querySelectorAll('.daycontent')];tabs.forEach(t=>t.addEventListener('click',()=>{let n=+t.dataset.day;tabs.forEach((b,i)=>b.classList.toggle('active',i===n));panels.forEach((p,i)=>p.classList.toggle('active',i===n));window.scrollTo({top:document.querySelector('.daytabs').offsetTop-8,behavior:'smooth'})});
-const checks=[...document.querySelectorAll('#checklist input')];checks.forEach(c=>{let k='madrid48-check-'+c.dataset.key;c.checked=localStorage.getItem(k)==='1';c.closest('label').classList.toggle('done',c.checked);c.addEventListener('change',()=>{localStorage.setItem(k,c.checked?'1':'0');c.closest('label').classList.toggle('done',c.checked)})});
+const cover=document.getElementById('giftCover');
+const tripApp=document.getElementById('tripApp');
+const openGift=document.getElementById('openGift');
+openGift.addEventListener('click',()=>{
+  cover.classList.add('opened');
+  window.setTimeout(()=>{cover.classList.add('hidden');tripApp.classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});},520);
+});
+const tabs=[...document.querySelectorAll('.daybtn')];
+const panels=[...document.querySelectorAll('.daycontent')];
+function activateDay(n){
+  tabs.forEach((b,i)=>{b.classList.toggle('active',i===n);b.setAttribute('aria-selected',i===n?'true':'false');});
+  panels.forEach((p,i)=>{p.classList.toggle('active',i===n);p.hidden=i!==n;});
+  const nav=document.querySelector('.daytabs');
+  if(nav) window.scrollTo({top:nav.getBoundingClientRect().top+window.scrollY-8,behavior:'smooth'});
+}
+tabs.forEach((tab)=>tab.addEventListener('click',()=>activateDay(Number(tab.dataset.day))));
+activateDay(0);
+const checks=[...document.querySelectorAll('#checklist input')];
+checks.forEach(c=>{
+  const k='madrid48-check-'+c.dataset.key;
+  try{c.checked=localStorage.getItem(k)==='1';}catch(e){}
+  c.closest('label').classList.toggle('done',c.checked);
+  c.addEventListener('change',()=>{
+    try{localStorage.setItem(k,c.checked?'1':'0');}catch(e){}
+    c.closest('label').classList.toggle('done',c.checked);
+  });
+});
 </script></body></html>
